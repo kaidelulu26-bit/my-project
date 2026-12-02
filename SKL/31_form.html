@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML form</title>
+</head>
+<body>
+    <!--dropdown list-->
+    <p>Choose your campus:</p>
+    <select name="campus" id="campus" multiple>
+    <option value="Crimson">Crimson</option>
+    <option value="Fuchsia">Fuchsia</option>
+    <option value="Morado">Morado</option>
+    <option value="Sangria">Sangria</option>
+    <option value="Indigo">Indigo</option>
+    </select><br>
+    <label for="">Address:</label>
+    <textarea name="address" id="address" rows="5" cols="50" placeholder="enter your address"></textarea><br>
+    <p>Your favourite food:</p>
+    <!--datalist-->
+    <input list="food">
+    <datalist id="food">
+        <option value="Pizza"></option>
+        <option value="Burger"></option>
+        <option value="Coffee"></option>
+        <option value="Tea"></option>
+        <option value="Milk"></option>
+        <option value="Ice-cream"></option>
+    </datalist><br><br>
+    <fieldset style="width: fit-content;">
+        <legend>Personalia</legend>
+        <label for="text">First name:</label><br>
+        <input type="text" name="fname" id="fname"><br>
+        <label for="text">Last name:</label><br>
+        <input type="text" name="lname" id="lname"><br>
+        <label for="mail">Email:</label><br>
+        <input type="email" name="mail" id="mail">
+    </fieldset><br>
+    <button type="submit" style="cursor: pointer;">Submit</button>
+</body>
+</html>

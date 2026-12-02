@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Club Registration</title>
+    <style>
+        form{border: none; border-radius: 15px; width: 300px; padding: 20px; margin: auto; box-shadow: 3px 4px 5px rgb(121, 74, 83);}
+        h2{text-align: center;}
+        input[type="text"], input[type="email"], input[type="date"], select, textarea{width: 100%; padding: 7px; margin-bottom: 12px; box-sizing: border-box;
+        }
+        .bottom{text-align: center;}
+        button{background-color: rgba(143, 57, 57, 0.4); border-radius: 5px; padding: 5px;}
+        button:hover{background-color: rgb(249, 1, 1); transform: scale(1.1);}
+    </style>
+</head>
+<body>
+    <h2>Welcome to our Music CLub!!!</h2>
+    <form action="">
+        <H2>Registration Form</H2>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Shin Khant Lin"><br>
+        <label for="mail">Email:</label><br>
+        <input type="email" id="mail" name="email"><br>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob"><br>
+        <label for="grade">Grade:</label><br>
+        <select name="grade" id="grade">
+            <option value="Select your grade.">Select your grade.</option>
+            <option value="7">Year 7</option>
+            <option value="8">Year 8</option>
+            <option value="9">Year 9</option>
+        </select><br>
+        <label for="campus">Campus:</label><br>
+        <select name="campus" id="campus">
+             <option value="Select your campus.">Select your campus.</option>
+            <option value="morado">Year Morado</option>
+            <option value="fuchsia">Fuchsia</option>
+            <option value="Sangri">Sangri</option>
+        </select><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="Male" name="gender" value="Male">
+        <label for="Male">Male</label>
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="Female">Female</label><br><br>
+        <label for="remark">Remark:</label>
+        <textarea name="remark" id="remark" rows="1
+        5" cols="35" placeholder="Why do you want to join Our Club?"></textarea><br>
+        <input type="checkbox" id="cbox" name="cbox" style="cursor: pointer;">
+        <label for="cbox">I agree to follow the club rules.</label><br><br>
+        <div class="button">
+            <button type="submit" style="cursor: pointer;">Register</button>
+            <button type="reset" style="cursor: pointer;">Reset</button>
+        </div>
+    </form>
+</body>
+</html>

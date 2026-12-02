@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+    <style>
+        form{ border: none; border-radius: 10px; width: 350px; padding: 20px; margin: 20px auto; box-shadow: 3px 5px 10px rgba(0,0,0,0.4);/*top/bottom, left/right, blurring, color*/}
+        h2, h3{ text-align: center;}
+        input{ width: 100%; padding: 5px; margin-bottom: 10px; box-sizing: border-box; /*keep the original width and height, including padding and border */}
+        .button{text-align: center;}
+        button{background-color: brown; color: aliceblue; border: none; border-radius: 10px; padding: 10px;}
+        button:hover{background-color: rgb(240, 107, 107); transform: scale(1.1);}
+    </style>
+</head>
+<body>
+    <h2>HTML Form</h2>
+    <form action="">
+        <h3>Login Form</h3>
+        <label for="username">Name</label><br>
+
+        <input type="text" id="username" name="username" placeholder="John" autocomplete="off"><br>
+
+        <label for="email">Email</label><br>
+
+        <input type="email" id="email" name="email" placeholder="abc11@gmail.com" required><br>
+
+        <label for="pwd">Password</label><br>
+
+        <input type="password" id="pwd" name="pwd" required autofocus><br>
+
+        <div class="button">
+            <button type="submit">Login</button>
+            <button type="reset">Clear</button>
+        </div>
+    </form>
+</body>
+</html>

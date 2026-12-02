@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+    <style>
+        input[type="radio"], input[type="checkbox"]{accent-color:rgb(171, 95, 95);}
+    </style>
+</head>
+<body>
+    <h2>HTML Form</h2>
+    <form action="">
+        <p>Choose one option:</p>
+        <input type="radio" id="html" name="language1" value="HTML">
+        <label for="html">HTML</label>
+        <input type="radio" id="css" name="language2" value="CSS">
+        <label for="css">CSS</label>
+         <input type="radio" id="js" name="language3" value="Javascript">
+        <label for="js">Javascript</label>
+        <p>Choose zero or more options:</p>
+        <input type="checkbox" id="eng" name="subject1" value="English">
+        <label for="eng">English</label><br>
+
+        <input type="checkbox" id="math" name="subject2" value="Mathematics">
+        <label for="math">Mathematics</label><br>
+
+        <input type="checkbox" id="mm" name="subject3" value="Myanmar">
+        <label for="mm">Myanmar</label><br>
+
+        
+        <input type="checkbox" id="sci" name="subject4" value="Science">
+        <label for="sci">Science</label><br>
+
+        
+        <input type="checkbox" id="gp" name="subject5" value="GP">
+        <label for="gp">GP</label><br>
+
+        <label for="">Choose a color:</label>
+        <input type="color" id="color" name="color" value="#ff00ff"><br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="bod" min="2000-01-01" max="2050-01-01"><br>
+
+        <label for="file">Upload file:</label>
+        <input type="file" id="file" name="file"><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="12" max="30" disabled><br>
+
+        <button type="button" onclick="alert('Siuuu!')">Click me!</button>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

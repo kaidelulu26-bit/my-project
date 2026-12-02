@@ -1,0 +1,7 @@
+body{background-color: antiquewhite;}
+
+h1{text-align: center; color: darkmagenta;}
+
+img{display: block; margin: auto;}
+
+a:hover{color: red; text-decoration: none; font-size: large;}
